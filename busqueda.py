@@ -7,7 +7,7 @@ from typing import Union, List, Tuple
 from sentence_transformers import SentenceTransformer
 import generar_descripciones
 
-
+#Prueba
 
 # Load the pre-trained Sentence-BERT model
 model_encoder = SentenceTransformer('all-MiniLM-L12-v2')
