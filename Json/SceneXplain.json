@@ -1,0 +1,662 @@
+[
+  {
+    "id": 63,
+    "image_path": "Imagenes/1.png",
+    "filename": "1.png",
+    "description": "The image displays a black rectangular UPS battery isolated against a white background. The battery has a clean and minimalist design, with a red sticker visible on its surface. The sticker contains product information, including the text \"APlus\" written prominently in black, and technical specifications related to the battery's charge voltage, charging range, and other details. The battery's form is slightly curved at the edges, adding a subtle design element to its otherwise utilitarian appearance. The overall setting is simple, ensuring the battery is the sole focus of the image.",
+    "description_length": 589,
+    "word_count": 90,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 66,
+    "image_path": "Imagenes/2.png",
+    "filename": "2.png",
+    "description": "The image shows a black surge protector and battery backup device with multiple power outlets on its front side. A few of these outlets have small indicator lights. A cord is plugged into one of the input ports on the device. The product is placed on a clean, white background, giving it a neat and organized appearance.",
+    "description_length": 320,
+    "word_count": 57,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 94,
+    "image_path": "Imagenes/3.png",
+    "filename": "3.png",
+    "description": "The image features a black, square-shaped electronic device with rounded edges, displayed against a plain white background. The device has multiple ports (likely USB ports) visible on its surface. A brand name “Aplus” is written in white on the top of the device. Its design appears sleek and modern, suggesting it is a piece of high-tech equipment.",
+    "description_length": 349,
+    "word_count": 57,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 101,
+    "image_path": "Imagenes/4.png",
+    "filename": "4.png",
+    "description": "The image shows a package of Maxell brand AAA alkaline batteries. The package has a blue and white design featuring two AAA batteries prominently displayed. The batteries are arranged side by side within the packaging. Each battery is yellow with blue lettering and has the words \"Maxell\" and \"Alkaline\" clearly visible. The background of the image is plain white, which enhances the visibility and clarity of the product.",
+    "description_length": 422,
+    "word_count": 68,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 104,
+    "image_path": "Imagenes/5.png",
+    "filename": "5.png",
+    "description": "The image displays a single Maxell alkaline C battery positioned upright on a plain white background. The battery has a blue and gold design, with the brand name \"MAXELL\" printed in black text near the top. Below the brand name, the word \"ALKALINE\" is also printed in black text. The battery is clean and well-defined, highlighting its distinctive color scheme and branding.",
+    "description_length": 374,
+    "word_count": 62,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 220,
+    "image_path": "Imagenes/6.png",
+    "filename": "6.png",
+    "description": "The image shows a single Maxell 9V battery placed on a white background. The battery features a gold upper section and a blue lower section. The brand name \"Maxell\" is prominently displayed in gold, and the word \"Alkaline\" appears on the body of the battery in blue. The positive (+) and negative (-) terminals are also visible. The battery occupies the central position within the frame, making it the clear focal point of the image.",
+    "description_length": 434,
+    "word_count": 75,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 223,
+    "image_path": "Imagenes/7.png",
+    "filename": "7.png",
+    "description": "The image displays two large cylindrical batteries placed side by side against a white background. The batteries are primarily blue with gold accents and metallic sheen. On the surface of the batteries, the brand name \"Maxell\" is written in bold gold text, accompanied by other identifying information such as \"Alkaline\" and the letter \"D,\" which indicates the battery size. The design of the batteries features a smooth and reflective metallic layer, creating a bright and vivid appearance against the plain background.",
+    "description_length": 520,
+    "word_count": 81,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 262,
+    "image_path": "Imagenes/8.png",
+    "filename": "8.png",
+    "description": "The image shows two AAA batteries placed side by side, in a standing position. The batteries are colored blue and gold, with the Maxell brand name prominently displayed in white font. The word \"alkaline\" is printed in red font on the batteries, and the designation \"AAA\" appears in white font.",
+    "description_length": 293,
+    "word_count": 50,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 265,
+    "image_path": "Imagenes/9.png",
+    "filename": "9.png",
+    "description": "The image displays two Maxell brand batteries placed side by side against a white background. The batteries feature a yellow and blue design, with the brand name \"Maxell\" written in black letters on the outer surface. No additional details about size or text labels on the batteries are conclusively discernible from the information provided.",
+    "description_length": 342,
+    "word_count": 54,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 274,
+    "image_path": "Imagenes/10.png",
+    "filename": "10.png",
+    "description": "The image features a green battery with a clean and minimalist design. The battery's casing bears the label \"Li Power,\" and additional printed information indicates it is a valve-regulated AGM (Absorbent Glass Mat) lead-acid battery. The battery is designed for deep-cycling purposes and has a capacity of 12Ah. It features terminal connections on the top and side of the casing. The background is pure white, emphasizing the battery as the primary subject of the image.",
+    "description_length": 470,
+    "word_count": 75,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 308,
+    "image_path": "Imagenes/11.png",
+    "filename": "11.png",
+    "description": "The image shows a solar energy system featuring a prominent white solar panel with a black-framed outline. To the right of the solar panel is a white box, appearing to be a solar inverter or charge controller. Several cables are depicted, including red, black, and green wiring, some of which are connected to components in the system. Two batteries are positioned near the cables, completing the hybrid solar setup. The background is entirely white, providing a clean and professional presentation of the products.",
+    "description_length": 515,
+    "word_count": 83,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 84,
+    "image_path": "Imagenes/12.png",
+    "filename": "12.png",
+    "description": "The image shows a black standing electric fan placed against a plain white background. The fan features a set of curved blades encased in a protective grille, mounted on a sleek black stand with an adjustable height. The design of the fan highlights its functional and modern appearance. The scene is minimalistic, with no other objects or people present, reinforcing the focus on the fan itself.",
+    "description_length": 396,
+    "word_count": 66,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 166,
+    "image_path": "Imagenes/13.png",
+    "filename": "13.png",
+    "description": "The image shows a standing electric fan with a white fan head and blades, mounted on a stand with silver and black elements. The fan's design is simple and minimalistic, with its focus emphasized against a plain white background. The overall appearance highlights the fan's clean and modern aesthetic.",
+    "description_length": 301,
+    "word_count": 49,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 233,
+    "image_path": "Imagenes/14.png",
+    "filename": "14.png",
+    "description": "The image shows a modern ceiling fan designed with a combination of black and gold elements. The fan features a series of black blades, with a central gold-colored component that houses a white light fixture. The sleek and elegant design is mounted on a white background, emphasizing its contemporary aesthetics. This fan would be well-suited for modern home environments and larger living spaces.",
+    "description_length": 397,
+    "word_count": 63,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 268,
+    "image_path": "Imagenes/15.png",
+    "filename": "15.png",
+    "description": "The image shows a black pedestal fan standing upright on a metal base. The base comprises four legs that provide support to the fan. The background is plain white, emphasizing the fan's sleek and functional design. The fan's central part houses the blades, enclosed in a protective metallic cage.",
+    "description_length": 296,
+    "word_count": 49,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 167,
+    "image_path": "Imagenes/16.png",
+    "filename": "16.png",
+    "description": "The image shows a freestanding household electric fan. The fan is predominantly white with some silver or grey detailing. It has five blades enclosed in a protective casing and is mounted on a vertical stand. The background is clean and white, accentuating the focus on the fan.",
+    "description_length": 278,
+    "word_count": 47,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 277,
+    "image_path": "Imagenes/17.png",
+    "filename": "17.png",
+    "description": "The image shows a split air conditioning system manufactured by the brand \"Royal.\" The setup includes an outdoor unit and an indoor unit. Both units are predominantly white in color, imparting a clean and neat appearance. The logo \"ROYAL\" featuring blue text is prominently displayed on the air conditioner. The outdoor unit includes a silver fan blade. The overall design appears functional and well-arranged.",
+    "description_length": 410,
+    "word_count": 64,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 291,
+    "image_path": "Imagenes/18.png",
+    "filename": "18.png",
+    "description": "The image showcases a white electronic device identified as an electrical meter. It has a digital display screen at the top for real-time monitoring of voltage and current. Below the display, there are three buttons, which appear to be used for controlling or adjusting settings. The device features a red logo with the brand name \"Magrom\" prominently placed on its surface, symbolizing its quality. Overall, the design is clean and functional, suggesting the device is intended for measuring electrical energy or system parameters in practical applications.",
+    "description_length": 558,
+    "word_count": 86,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 11,
+    "image_path": "Imagenes/19.png",
+    "filename": "19.png",
+    "description": "The image shows a portable white and blue washing machine designed for top-loading. The machine's top features a white door hinged at the top. Above the door, there is a round control knob on the right and two smaller knobs on the left. On the door, there is a sticker in the shape of a heart with the text \"1 Year Warranty\" printed on it. Below the door, there is a semi-circular transparent panel that partially reveals the machine's blue interior. The overall setting is clean and bright, with a white background that highlights the neat and practical design of the machine.",
+    "description_length": 577,
+    "word_count": 102,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 13,
+    "image_path": "Imagenes/20.png",
+    "filename": "20.png",
+    "description": "The image displays a single black TV wall mount against a plain white background. The mount features multiple arms designed to support a flat-screen television and allow for its adjustment. The mount is extended in the center of the image, showcasing its versatility for movement. There is no additional hardware, and the mount is not attached to a wall, keeping the focus entirely on its design and functionality.",
+    "description_length": 414,
+    "word_count": 68,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 32,
+    "image_path": "Imagenes/21.png",
+    "filename": "21.png",
+    "description": "The image features a promotional advertisement for a 4K Ultra HD smart TV. The TV screen displays a woman wearing swimwear, leaning forward on a surfboard in the ocean. The scene features dark blue water and white waves, highlighting the vibrant clarity of the display. The atmosphere of the advertisement is dynamic and engaging, aimed at showcasing the TV’s ability to deliver immersive visuals.",
+    "description_length": 397,
+    "word_count": 64,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 33,
+    "image_path": "Imagenes/22.png",
+    "filename": "22.png",
+    "description": "The image showcases a promotional display for a 65-inch UHD 4K Android TV. The screen prominently features the text \"65 UHD 4K androidtv\" in bold, white letters at its center. Beneath the text, a row of app logos is displayed, including YouTube, Amazon Prime Video, Netflix, and Disney+. The TV design is modern, with rounded corners and a sleek, minimalist aesthetic. The background is plain white to emphasize the product.",
+    "description_length": 424,
+    "word_count": 70,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 34,
+    "image_path": "Imagenes/23.png",
+    "filename": "23.png",
+    "description": "The image depicts a vibrant and dynamic scene displayed on a smart TV screen, showcasing a man paddling on a surfboard in turquoise-colored ocean water. The surfer is positioned at the center of the composition, lying on the surfboard as he navigates the water. The ocean surface is textured with white sea foam, likely stirred by nearby waves. Above, the sky is partially filled with clouds, creating a contrasting backdrop. The surfer is holding onto the edges of the surfboard as he paddles forward. The TV screen highlights sharp contrast and rich details, emphasizing the vibrant colors of the scene. The black frame of the TV forms a visible boundary around the image, and textual elements indicating the size and specifications of the TV are mentioned in some corners.",
+    "description_length": 775,
+    "word_count": 129,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 111,
+    "image_path": "Imagenes/24.png",
+    "filename": "24.png",
+    "description": "The image features a black electric hair clipper on a white background, presenting a clean and minimalistic appearance. The device includes the Taurus logo positioned prominently at the top of the clipper body. A cord extends from one side of the clipper, indicating it is a corded device. The clipper has a sleek and slightly curved design, with a slot at the top for the cutting blade. Surrounding the blade slot is a red ring, which adds a notable visual element to the otherwise black body of the clipper. The overall design suggests a professional and ergonomic tool for grooming purposes.",
+    "description_length": 594,
+    "word_count": 101,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 123,
+    "image_path": "Imagenes/25.png",
+    "filename": "25.png",
+    "description": "The image displays a white, square-shaped sandwich toaster with a plastic exterior. The lid of the appliance features two red buttons and a green button arranged in a horizontal line. The toaster is positioned neatly on a white surface, contributing to a clean and tidy presentation.",
+    "description_length": 283,
+    "word_count": 46,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 126,
+    "image_path": "Imagenes/26.png",
+    "filename": "26.png",
+    "description": "The image displays a black and silver pop-up toaster against a white background. The toaster has two slots for bread positioned on the top. The front of the toaster features the Taurus logo, and it is equipped with two control knobs, one situated on the left side and the other on the right side of the toaster. The silver body is complemented by black accents, including the slots and the area around the knobs.",
+    "description_length": 412,
+    "word_count": 74,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 129,
+    "image_path": "Imagenes/27.png",
+    "filename": "27.png",
+    "description": "The image shows a neatly arranged kitchen set featuring a white hand blender with a clean and minimalistic design. The hand blender is accompanied by accessories, including a transparent cup or jar with a lid and a sport bottle featuring contrasting interior and exterior colors. The brand \"Taurus\" is associated with the set, emphasizing a modern and organized aesthetic.",
+    "description_length": 372,
+    "word_count": 59,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 139,
+    "image_path": "Imagenes/28.png",
+    "filename": "28.png",
+    "description": "The image shows a 32-inch smart TV with a sleek black body and a thin edge design. The screen displays a high-definition image of a man riding a bicycle in an outdoor setting. The scene within the screen features a grassy trail under a light blue sky with scattered clouds, creating a natural and vibrant atmosphere. The edges of the TV appear to include functional ports, including USB and HDMI connections. The overall presentation highlights the TV’s clarity and detailed image quality.",
+    "description_length": 489,
+    "word_count": 82,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 141,
+    "image_path": "Imagenes/29.png",
+    "filename": "29.png",
+    "description": "The image features an electric pressure cooker displayed against a plain white background. The cooker has a black and silver design, with a stainless steel body complemented by a black lid. The product bears the brand name \"ROYAL,\" which is prominently displayed on the front of its stainless steel body. The lid is circular and equipped with a black handle for easy operation. The pressure cooker includes practical features such as a central control panel with a large dial and function keys, enhancing its user-friendliness. The overall design is modern, clean, and functional, emphasizing its role as a useful kitchen appliance.",
+    "description_length": 632,
+    "word_count": 101,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 147,
+    "image_path": "Imagenes/30.png",
+    "filename": "30.png",
+    "description": "The image displays an electric black coffee maker placed against a clean white background. The coffee maker features a sleek cylindrical body with a handle and pouring spout, and it sits on a rectangular electric base. The base includes red buttons, adding a pop of color to the otherwise monochromatic design. The overall design of the coffee maker is modern and minimalist.",
+    "description_length": 375,
+    "word_count": 62,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 149,
+    "image_path": "Imagenes/31.png",
+    "filename": "31.png",
+    "description": "The image displays a white blender with a transparent cylindrical blending jar placed on a plain white surface. The blending jar, which has a capacity of 1.5 liters, is attached to the blender base. The blender base, rectangular in shape, features four control buttons arranged in a horizontal row. The overall design is clean and minimalistic, with no additional components or visible background elements. The aesthetic conveys simplicity and modernity, focusing entirely on the blender.",
+    "description_length": 488,
+    "word_count": 75,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 158,
+    "image_path": "Imagenes/32.png",
+    "filename": "32.png",
+    "description": "The image showcases a close-up view of an electric juicer set against a plain white background. The setup consists of a transparent container with a handle and a spout, as well as an orange juicing mechanism on top. A black ring is visible near the upper part of the container, and the brand name \"Taurus\" is displayed prominently. A black power cord can be seen attached to the underside of the setup, emphasizing its electric functionality. The overall presentation feels clean and minimalistic.",
+    "description_length": 497,
+    "word_count": 83,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 178,
+    "image_path": "Imagenes/33.png",
+    "filename": "33.png",
+    "description": "The image displays a black surge protector with a total of 12 power outlets and 2 USB charging ports, designed for extensive power distribution. The outlets are organized in rows across the left and middle portions of the power board. The surge protector also features a red indicator light. A black power cord is plugged into one of the outlets. Next to the surge protector, there is a black plug with a circular button or an indicator light (orange or red) in its center, partially inserted into an adjacent outlet. The device is set against a white background, with minimal additional elements visible.",
+    "description_length": 605,
+    "word_count": 103,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 253,
+    "image_path": "Imagenes/34.png",
+    "filename": "34.png",
+    "description": "The image depicts a portable mini washing machine with a predominantly white body and a blue transparent lid. The brand \"Milexus\" is displayed on the machine, accompanied by the slogan \"Clean & Soft.\" The machine's control panel is found on the top section and features buttons or knobs, though their exact configuration is not clearly discernible. There is a drainage feature, possibly facilitated by a blue pipe or hose connected to the machine. The appliance is placed against a simple white backdrop with a clean and minimalistic appearance.",
+    "description_length": 545,
+    "word_count": 88,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 271,
+    "image_path": "Imagenes/35.png",
+    "filename": "35.png",
+    "description": "The image displays a purple hair dryer with a sleek and professional design. The brand name \"Taurus\" is written in white on the body of the dryer. The device includes an attached nozzle, and it is positioned centrally against a plain white background, creating a clean and minimalist visual presentation.",
+    "description_length": 304,
+    "word_count": 50,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 280,
+    "image_path": "Imagenes/36.png",
+    "filename": "36.png",
+    "description": "The image displays a yellow and black electric pressure washer against a clean white background. The pressure washer is branded with the name \"COOFIX,\" which is prominently visible on its body. It features a practical design, including a carrying handle on one side and an adjustable spray nozzle connected to the machine. The overall presentation highlights the product's functionality in a simple and uncluttered setup.",
+    "description_length": 421,
+    "word_count": 65,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 283,
+    "image_path": "Imagenes/37.png",
+    "filename": "37.png",
+    "description": "The image depicts an electric water pump with a compact and streamlined design. The pump's main body is painted in blue with black components, including a black spiral pipe extending toward a silver pipe on the left side. A yellow plastic handle is attached to the right side of the pump, likely for portability. The pump is set against a clean, white background, allowing the glossy and metallic surfaces to stand out.",
+    "description_length": 419,
+    "word_count": 72,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 284,
+    "image_path": "Imagenes/38.png",
+    "filename": "38.png",
+    "description": "The image displays an electric pump with a dark-colored body, appearing either black or dark blue, placed against a plain white background. The pump includes black wires or cables connected to it, and its head features a round shape with a smooth surface. A silver connector is attached to the head of the pump. The white background highlights the pump as the central object without any other visible elements.",
+    "description_length": 410,
+    "word_count": 69,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 287,
+    "image_path": "Imagenes/39.png",
+    "filename": "39.png",
+    "description": "The image shows a white chest freezer with its lid open. The freezer is compact in size and has a clean, minimalistic design. The interior of the freezer is white and features partitions or layers of shelves. A logo with the text \"BP-Guide.id\" is visible on the front of the freezer, near the bottom edge. The freezer is placed on a white surface with a plain white background, creating a tidy and organized appearance. There are two small black trays or tags visible inside near the bottom of the lid.",
+    "description_length": 502,
+    "word_count": 90,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 289,
+    "image_path": "Imagenes/40.png",
+    "filename": "40.png",
+    "description": "The image shows a black and silver portable washing machine placed in the center against a bright white background. The appliance has a modern design, featuring a digital interface positioned on the top, along with two knobs for control. Its overall structure appears compact, with four small legs providing support at the base. The scene is minimalistic, with no additional objects or clutter visible in the shot. The focus is entirely on the washing machine, and the background consists of a plain white wall, enhancing the clean and simple aesthetic of the image.",
+    "description_length": 566,
+    "word_count": 93,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 293,
+    "image_path": "Imagenes/41.png",
+    "filename": "41.png",
+    "description": "The image shows a black power strip set against a plain white background. The power strip has four sockets arranged in a row, with two USB ports located near the sockets. A red control switch is positioned at the end of the power strip. An attached black cable is visible to the right, neatly wrapped for organization. The overall design is simple and functional, with a clean and structured appearance.",
+    "description_length": 403,
+    "word_count": 70,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 303,
+    "image_path": "Imagenes/42.png",
+    "filename": "42.png",
+    "description": "The image shows a black rectangular electronic device against a plain white background. The device features multiple ports on its side, including a USB port and another port that could be used for HDMI or AV connections. The surface of the device appears smooth, and some indicator lights are visible on one side—one green and one blue. There is no prominent antenna visible. The overall design of the device is minimal, with a focus on functionality.",
+    "description_length": 451,
+    "word_count": 76,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 24,
+    "image_path": "Imagenes/43.png",
+    "filename": "43.png",
+    "description": "The image shows an APC-branded black battery backup and surge protector lying on beige carpet. The device is rectangular in shape, with multiple electrical outlets located on its surface. A black power cord is plugged into one of the outlets. The overall appearance suggests a practical setup in a domestic or office setting.",
+    "description_length": 325,
+    "word_count": 53,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 22,
+    "image_path": "Imagenes/44.png",
+    "filename": "44.png",
+    "description": "The image displays an Intel Core i3 processor positioned next to its packaging on a clean white background. The processor is accompanied by a heat sink component, designed to manage thermal output, which includes black metal hardware. The packaging, a box in a predominantly blue color, features the Intel branding prominently. The overall composition is simple and professional, emphasizing the product as the central focus.",
+    "description_length": 425,
+    "word_count": 65,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 23,
+    "image_path": "Imagenes/45.png",
+    "filename": "45.png",
+    "description": "The image displays a black computer keyboard and mouse set, placed against a clean white background. The keyboard is positioned diagonally, with the upper section angled upward, while the mouse is located directly below the keyboard. Both devices are connected by a black cable. The keyboard features a rectangular layout of keys in rows, with most keys in a standard uniform color. The mouse is compact and includes a scroll wheel positioned in the center and two buttons on its main surface. The minimalistic presentation highlights the functionality and simplicity of the items.",
+    "description_length": 581,
+    "word_count": 93,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 25,
+    "image_path": "Imagenes/46.png",
+    "filename": "46.png",
+    "description": "The image shows an ADATA C008 USB 2.0 flash drive placed on a white background. The drive is predominantly white with a light blue section near the USB port. The ADATA logo is printed in black on the body. The shape of the USB drive is oval at the front and tapers toward the back for a streamlined design.",
+    "description_length": 306,
+    "word_count": 59,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 31,
+    "image_path": "Imagenes/47.png",
+    "filename": "47.png",
+    "description": "The image shows a close-up of an Ethernet connector, specifically the RJ45 end of a Cat 6a cable. The connector features gold-plated contacts encased in a clear rectangular plastic housing. The image is set against a clean, white background, emphasizing the high-quality materials and design of the product.",
+    "description_length": 307,
+    "word_count": 48,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 88,
+    "image_path": "Imagenes/48.png",
+    "filename": "48.png",
+    "description": "The image shows a black gaming mouse and its corresponding packaging displayed against a white background. The mouse has an ergonomic design, with smooth side edges and slightly curved front edges. It features a scorpion symbol illuminated by red light on its surface, two side buttons, and a central button. The packaging, placed on the left side of the image, is also black and prominently displays product branding. The text \"Maxell\" is written in white, while \"MXG gaming mouse\" appears in red. The packaging highlights key product features, including \"Gaming Mouse,\" \"6200 DPI,\" and \"4 DPI Settings\" written in red font, as well as a red \"M\" logo. Overall, the image is presented in a clean and focused manner, drawing attention to the product without any additional distractions.",
+    "description_length": 785,
+    "word_count": 128,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 169,
+    "image_path": "Imagenes/49.png",
+    "filename": "49.png",
+    "description": "The image features a computer mouse prominently displayed on a white background. The mouse is primarily black with transparent components, including a wheel and parts of its casing. It is a wired mouse, connected by a thin black cable that extends out of the frame. The lighting is bright and even, and the image is sharply focused, emphasizing the mouse's design and usability.",
+    "description_length": 378,
+    "word_count": 63,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 179,
+    "image_path": "Imagenes/50.png",
+    "filename": "50.png",
+    "description": "The image displays a black USB wired computer keyboard placed on a white background. The keyboard has black keys with white letters, and the space bar is also black. A cable is visible coming out of the top of the keyboard, indicating a wired connection. The keyboard design features slightly raised edges on the top and sides, giving it a clean and simple look. The white background emphasizes the keyboard as the central focus of the image, with no other elements or clutter visible in the scene.",
+    "description_length": 498,
+    "word_count": 87,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 181,
+    "image_path": "Imagenes/51.png",
+    "filename": "51.png",
+    "description": "The image displays a black wireless earphone set with its charging case, placed on a white background. The charging case is spherical in design with smooth surfaces, giving it a minimalist and modern style. It is open to reveal two wireless earbuds inside. The earbuds have a rounded, ergonomic design and fit neatly into specific slots within the case. Both the earbuds and the charging case are entirely black in color, creating a sleek and unified appearance. The overall design emphasizes simplicity and functionality.",
+    "description_length": 522,
+    "word_count": 84,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 182,
+    "image_path": "Imagenes/52.png",
+    "filename": "52.png",
+    "description": "The image shows a pair of red and black earphones packaged in a white box with the brand name Maxell prominently displayed. The earphones are designed with a 3.5mm plug and appear neatly arranged within the packaging, which is clean and minimalistic in design.",
+    "description_length": 260,
+    "word_count": 44,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 190,
+    "image_path": "Imagenes/53.png",
+    "filename": "53.png",
+    "description": "The image depicts the packaging for Maxell Kid'z Wireless Bluetooth Headphones. The packaging includes a red and blue color scheme that matches the product's design. A young boy is featured on the front of the packaging, wearing the headphones and holding a blue smartphone, representing the product in use. The headphones are designed specifically for children aged 8 and above and include features such as Bluetooth connectivity and USB-C charging. The overall presentation conveys a cheerful and energetic tone, appealing to a younger audience.",
+    "description_length": 547,
+    "word_count": 84,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 193,
+    "image_path": "Imagenes/54.png",
+    "filename": "54.png",
+    "description": "The image features a pair of colorful over-ear headphones. The headphones have a vibrant color scheme consisting of purple and a bright lime green or yellow accent. The ear cups are rounded and padded with soft materials to ensure comfort for prolonged usage. The headphones are wireless and adjustable, with a foldable design for easy storage and portability. The overall design is cheerful and lively, making the headphones potentially appealing to children or anyone who enjoys vibrant and playful aesthetics.",
+    "description_length": 512,
+    "word_count": 80,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 196,
+    "image_path": "Imagenes/55.png",
+    "filename": "55.png",
+    "description": "",
+    "description_length": 0,
+    "word_count": 0,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 199,
+    "image_path": "Imagenes/56.png",
+    "filename": "56.png",
+    "description": "",
+    "description_length": 0,
+    "word_count": 0,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 200,
+    "image_path": "Imagenes/57.png",
+    "filename": "57.png",
+    "description": "The image depicts a large, black computer monitor mounted on a thin tripod stand, set against a white background. The screen displays a prominent three-dimensional abstract image of a blue form resembling a flower or petals fanning outward, giving a sense of depth. The monitor has a sleek black frame, and its minimalist design is complemented by the absence of visible additional elements, emphasizing the monitor and its vibrant display.",
+    "description_length": 440,
+    "word_count": 70,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 202,
+    "image_path": "Imagenes/58.png",
+    "filename": "58.png",
+    "description": "The image displays a sleek, curved computer monitor mounted on a black stand. The monitor features an ultra-wide screen design and is set against a plain, white background. On the screen, there is a vibrant and dynamic depiction of a gradient-colored landscape. The gradient transitions through warm tones of yellow, orange, and brown to cooler blue and violet hues, evoking a serene and scenic atmosphere. The screen also shows a mountain scene with a figure in the distance, potentially holding a camera, set under a sky resembling the colors of a setting sun.",
+    "description_length": 562,
+    "word_count": 93,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 205,
+    "image_path": "Imagenes/59.png",
+    "filename": "59.png",
+    "description": "The image showcases a black 32-inch curved gaming monitor with a modern and sleek design. The monitor features a curved screen with a resolution of 2560x1440, making it suitable for a high-quality visual experience. The screen is labeled with details such as \"QHD\" and \"1500R,\" indicating its Quad HD resolution and tight curvature. The monitor boasts gaming-oriented specifications, including a refresh rate of 180Hz, a response time of 0.5ms, and a 95% color gamut. On the display panel, various elements are visible, including a certification badge labeled \"PC Plus Reader's Choice\" and gaming-related features such as \"Rapid VAA\" and \"DisplayHDR.\" The overall atmosphere and design of the monitor suggest it is designed for gaming enthusiasts who seek a professional, high-performance display.",
+    "description_length": 797,
+    "word_count": 121,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 18,
+    "image_path": "Imagenes/60.png",
+    "filename": "60.png",
+    "description": "The image shows a Seagate BarraCuda internal hard drive placed next to its packaging box. The hard drive features a primarily black-and-white casing, while the box displays a green brand design associated with Seagate's BarraCuda line. The hard drive and the box are set against a clean, plain white background. The packaging prominently showcases the hard drive's image on its cover, reflecting some of the key design elements seen on the product itself.",
+    "description_length": 455,
+    "word_count": 73,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 295,
+    "image_path": "Imagenes/61.png",
+    "filename": "61.png",
+    "description": "The image shows the packaging of an Intel Pentium Gold Processor. The primary design of the box features a blue background with interlaced stripes of white and blue. Prominent golden or yellow text highlights the product name, \"Pentium Gold.\" The Intel logo is displayed in the upper-right corner of the box. The packaging has a modern and technical appearance, with details that indicate this is a product designed for computers. The overall context suggests that this is a promotional image showcasing the processor and its packaging.",
+    "description_length": 536,
+    "word_count": 86,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 299,
+    "image_path": "Imagenes/62.png",
+    "filename": "62.png",
+    "description": "The image displays a close-up of a single DDR4 RAM (Random Access Memory) module, commonly used in computers. The module is green in color, with gold contact edges along the bottom for connection to a motherboard. A series of rectangular silver or gray components, which are the memory chips, are arranged in a row along its surface. The module is positioned horizontally on a plain white background, with no other objects or elements in the frame.",
+    "description_length": 448,
+    "word_count": 76,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 297,
+    "image_path": "Imagenes/63.png",
+    "filename": "63.png",
+    "description": "The image displays a Gigabyte H510M H V2 motherboard alongside its packaging. The motherboard is compact and contains multiple components, including gold-colored areas and visible screws. There is text and logos on its surface. The accompanying packaging is black with prominent branding, including the words \"H510M H V2\" and \"Gigabyte.\" This product is marketed as an \"Ultra Durable\" motherboard.",
+    "description_length": 397,
+    "word_count": 59,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 301,
+    "image_path": "Imagenes/64.png",
+    "filename": "64.png",
+    "description": "The image shows a TooQ ECOPOWER II 500W modular ATX computer power supply unit, designed with a gray body and equipped with a black fan for cooling. The product has an 80PLUS Bronze certification, emphasizing high efficiency, low noise, and reduced energy consumption. It is depicted alongside its packaging box, which is primarily black and prominently displays the brand \"TooQ\" and the model information \"ECOPOWER II 500W\" in bold text. The packaging highlights the unit's environmentally friendly design and compatibility with gaming or server setups. Additional product specifications and features are written on the box, including a label that reads \"For Win/Server.\" The power supply is characterized as modular and suitable for advanced computer builds.",
+    "description_length": 760,
+    "word_count": 115,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 305,
+    "image_path": "Imagenes/65.png",
+    "filename": "65.png",
+    "description": "The image shows a TP-Link wireless router placed on a white background. The router is primarily white in color, with two black external antennas extending upward. The TP-Link logo is visible on the front of the router, emphasizing its brand identity. The device's design appears clean and functional, suitable for wireless internet connectivity.",
+    "description_length": 345,
+    "word_count": 53,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  },
+  {
+    "id": 307,
+    "image_path": "Imagenes/66.png",
+    "filename": "66.png",
+    "description": "The image depicts an off-grid solar power system. At the top left, there is a large black solar panel, composed of three long, narrow solar cells aligned in a slanted arrangement. Toward the bottom right of the image, a white rectangular inverter is visible, featuring a digital screen and two buttons on its upper part. Positioned beside the inverter is a 200Ah 12V battery. Near the inverter and battery, insulated red and black electric wires can also be seen. These components collectively represent a compact and functional renewable energy setup.",
+    "description_length": 552,
+    "word_count": 90,
+    "algorithm_used": "jelly",
+    "timestamp": "2025-10-09 01:21:43"
+  }
+]
